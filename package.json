@@ -14,7 +14,7 @@
     "jade": "^1.11.0",
     "postcss-autoreset": "^1.1.5",
     "postcss-cli": "^2.5.2",
-    "postcss-loader": "^0.9.1",
+    "postcss-loader": "^0.13.0",
     "react": "^15.3.0",
     "react-dom": "^15.3.0",
     "style-loader": "^0.13.1",
