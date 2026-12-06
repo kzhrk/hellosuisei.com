@@ -1,7 +1,7 @@
 {
   "author": "kzhrk",
   "devDependencies": {
-    "autoprefixer": "^6.4.0",
+    "autoprefixer": "^10.0.0",
     "babel-core": "^6.13.2",
     "babel-loader": "^6.2.4",
     "babel-preset-es2015": "^6.13.2",
