@@ -9,7 +9,7 @@
     "browser-sync": "^2.14.0",
     "copy": "^0.3.0",
     "css-loader": "^0.23.1",
-    "del-cli": "^0.2.0",
+    "del-cli": "^8.0.0",
     "gh-pages": "^0.11.0",
     "jade": "^1.11.0",
     "postcss-autoreset": "^1.1.5",
