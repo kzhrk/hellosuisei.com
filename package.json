@@ -12,7 +12,7 @@
     "del-cli": "^0.2.0",
     "gh-pages": "^0.11.0",
     "jade": "^1.11.0",
-    "postcss-autoreset": "^1.1.5",
+    "postcss-autoreset": "^3.0.0",
     "postcss-cli": "^2.5.2",
     "postcss-loader": "^0.9.1",
     "react": "^15.3.0",
